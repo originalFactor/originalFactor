@@ -7,7 +7,7 @@
 [![X](https://img.shields.io/badge/X-@Cat09MeowX-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Cat09MeowX)
 [![Telegram](https://img.shields.io/badge/Telegram-@cat09meow-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/cat09meow)
 [![Blog](https://img.shields.io/badge/Blog-ptoe.cc-FF5722?style=flat-square&logo=hexo&logoColor=white)](https://www.ptoe.cc/)
-[![爱发电](https://img.shields.io/badge/爱发电-qwenbotq-946CE6?style=flat-square&logo=afdian&logoColor=white)](https://afdian.com/a/qwenbotq)
+[![爱发电](https://img.shields.io/badge/爱发电-originalFactor-946CE6?style=flat-square&logo=afdian&logoColor=white)](https://afdian.com/a/originalFactor)
 [![GitHub Followers](https://img.shields.io/github/followers/originalFactor?style=social)](https://github.com/originalFactor?tab=followers)
 
 </div>
