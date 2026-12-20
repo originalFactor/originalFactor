@@ -15,10 +15,8 @@
 ## 👋 About
 
 - 🏳️‍🌈 Furry · INFP-T · based in Guangzhou
-- 🔭 Building **Messenger** (AI chat and learning companion for Android, desktop and Wear OS), **EasyTierCompose** (EasyTier mesh VPN for Android), and AI workflow tools around **CC Switch** and **Magpie**
-- 🌱 Writing about algorithms and math at [ptoe.cc](https://www.ptoe.cc/)
-- 🤝 Shipping with the [ECSDevs](https://github.com/ECSDevs) team
-- 💬 Ask me about Kotlin Multiplatform, Rust ↔ Python bindings, Nonebot2 bots, or Android root/kernel tinkering
+- 🔭 Building AI tooling around **Magpie** / **CC Switch**, Android apps, and the occasional kernel patch
+- 🌱 Writing at [ptoe.cc](https://www.ptoe.cc/) · shipping with [ECSDevs](https://github.com/ECSDevs)
 
 ## ⚡ Tech Stack
 
@@ -64,15 +62,9 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Messenger**](https://github.com/originalFactor/Messenger) | Open-source AI chat and learning companion for Android, Windows, macOS, Linux and Wear OS. Supports custom assistants, local conversations, optional cloud sync and tool access. | Kotlin · Compose Multiplatform · Rust · SQLite |
 | [**EasyTierCompose**](https://github.com/originalFactor/EasyTierCompose) | Android client for the EasyTier decentralized mesh VPN, with Material 3 UI, profile management, configuration-server support and VPN Service/root TUN modes. | Kotlin · Jetpack Compose · Rust · JNI |
-| [**QwenBotQ**](https://github.com/originalFactor/QwenBotQ) | QQ bot with OpenAI-compatible LLM chat, persistent context, image search, E-Hentai downloads, points, blackjack and Bilibili subscriptions. | Python · Nonebot2 · NapCatQQ · MongoDB |
-| [**CC Switch Lite**](https://github.com/originalFactor/cc-switch-lite) | Desktop manager for Claude Code, Claude Desktop, Codex, Gemini CLI and Grok Build: switch providers and manage MCP, Skills, Prompts, sessions and usage. | Rust · Tauri 2 · TypeScript |
 | [**magpie-advanced-provider**](https://github.com/originalFactor/magpie-advanced-provider) | Magpie multi-provider plugin: OpenAI Responses / Chat Completions / Anthropic Messages, context auto-compaction, provider templates, key pools, routing takeover, balance queries and check-ins. | JavaScript · Magpie |
+| [**QwenBotQ**](https://github.com/originalFactor/QwenBotQ) | QQ bot with OpenAI-compatible LLM chat, persistent context, image search, E-Hentai downloads, points, blackjack and Bilibili subscriptions. | Python · Nonebot2 · NapCatQQ · MongoDB |
+| [**Messenger**](https://github.com/originalFactor/Messenger) | Open-source AI chat and learning companion for Android, Windows, macOS, Linux and Wear OS. Supports custom assistants, local conversations, optional cloud sync and tool access. | Kotlin · Compose Multiplatform · Rust · SQLite |
 | [**wafer-ts**](https://github.com/originalFactor/wafer-ts) | Anti-detection HTTP client for TypeScript: TLS fingerprinting, WAF challenge solving and cookie management. Inspired by wafer (Python). | TypeScript · impit |
-| [**PythonizeYAML**](https://github.com/originalFactor/PythonizeYAML) | PyYAML-compatible YAML library with a Rust lossless round-trip engine that preserves comments, layout and scalar styles. | Rust · PyO3 · Python |
-| [**llm-typewriter**](https://github.com/originalFactor/llm-typewriter) | Compose streaming-text renderer for LLM apps with progressive Markdown, syntax-highlighted code, LaTeX math, speed curves and accessibility support. [Maven Central](https://central.sonatype.com/artifact/cc.ptoe/llm-typewriter) | Kotlin · Compose |
-| [**ZCodeModelsPuller**](https://github.com/originalFactor/ZCodeModelsPuller) | Windows injector for ZCode that adds automatic model discovery, models.dev metadata filling and configurable reasoning efforts. | Python · JavaScript · Electron |
-
-Also: [EHentaiX](https://github.com/originalFactor/EHentaiX) async gallery client, [SyncFile](https://github.com/originalFactor/SyncFile) downloader, Magisk modules ([magisk_noadbroot](https://github.com/originalFactor/magisk_noadbroot), [magisk-forcerkp](https://github.com/originalFactor/magisk-forcerkp)), sm8650 kernel build scripts, [ghssh](https://github.com/originalFactor/ghssh), and [CC:Tweaked](https://github.com/originalFactor/cc-tweaked-scripts) automation.
-
+| [**CC Switch Lite**](https://github.com/originalFactor/cc-switch-lite) | Desktop manager for Claude Code, Claude Desktop, Codex, Gemini CLI and Grok Build: switch providers and manage MCP, Skills, Prompts, sessions and usage. | Rust · Tauri 2 · TypeScript |
